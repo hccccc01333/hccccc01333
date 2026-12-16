@@ -1,20 +1,16 @@
-<div align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="Rainfun — From data to decisions. Build, measure, verify, iterate." />
+<p align="center"><img src=".github/readme/hero.svg" alt="Rainfun: Build it. Measure it. Verify it." width="100%"></p>
 
-  <br/>
+# Rainfun
 
-  **Applied Statistics · Data Science · AI Agent Engineering**
+应用统计硕士在读。我做能跑起来的 Agent 和数据工具，也关注怎么验证它们做对了。
 
-  从数据、模型到 Agent 和实际产品。<br/>
-  我喜欢把想法变成可运行的系统，也希望每个结论都有证据、每次改进都能验证。
+| 代表项目 | 可以直接检查什么 |
+| --- | --- |
+| **[dsh-eval](https://github.com/hccccc01333/dsh-eval#readme)** · Agent 评测 | 同一批任务的配对比较，沿报告回查单题和运行日志。 |
+| **[SkillProof](https://github.com/hccccc01333/skillproof#readme)** · 浏览器任务验证 | 比较操作回放和技能执行；在自建测试应用里复现报告。 |
+| **[dsh-excel-chat](https://github.com/hccccc01333/dsh-excel-chat#readme)** · Excel Agent | 跑一个样例，看公式修改前后差异和自动核验结果。 |
 
-  <p>
-    <a href="https://hccccc01333.github.io/">Website</a> ·
-    <a href="https://www.kaggle.com/afterrain42">Kaggle</a> ·
-    <a href="mailto:rainfun446@gmail.com">Email</a> ·
-    <a href="https://github.com/hccccc01333?tab=repositories">All repositories</a>
-  </p>
-</div>
+[个人网站](https://hccccc01333.github.io/) · [Kaggle](https://www.kaggle.com/afterrain42) · [全部仓库](https://github.com/hccccc01333?tab=repositories) · [Email](mailto:rainfun446@gmail.com)
 
 ---
 
@@ -116,3 +112,5 @@
 <div align="center">
   <sub><a href="https://github.com/hccccc01333?tab=repositories">Explore all repositories</a> · <a href="https://github.com/hccccc01333/hccccc01333">Profile source</a> · <a href="mailto:rainfun446@gmail.com">Contact</a></sub>
 </div>
+
+<sub>[Project icon · SVG](.github/readme/icon.svg)</sub>
