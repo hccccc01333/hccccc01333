@@ -10,7 +10,7 @@
 | **[SkillProof](https://github.com/hccccc01333/skillproof#readme)** · 浏览器任务验证 | 比较操作回放和技能执行；在自建测试应用里复现报告。 |
 | **[dsh-excel-chat](https://github.com/hccccc01333/dsh-excel-chat#readme)** · Excel Agent | 跑一个样例，看公式修改前后差异和自动核验结果。 |
 
-[个人网站](https://hccccc01333.github.io/) · [Kaggle](https://www.kaggle.com/afterrain42) · [全部仓库](https://github.com/hccccc01333?tab=repositories) · [Email](mailto:rainfun446@gmail.com)
+[个人网站](https://hccccc01333.github.io/) · [X @Rainfun_ch](https://x.com/Rainfun_ch) · [Kaggle](https://www.kaggle.com/afterrain42) · [全部仓库](https://github.com/hccccc01333?tab=repositories) · [Email](mailto:rainfun446@gmail.com)
 
 ---
 
