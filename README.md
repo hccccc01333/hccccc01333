@@ -28,11 +28,11 @@
 | 领域 | 在解决什么问题 | |
 | :-- | :-- | :-- |
 | **01 · AI Agents & Applications** | 让 AI 在真实业务场景中完成多步任务 | [项目 ↓](#agent-apps) |
-| **02 · Evaluation & Reliability** | 判断 Agent 的输出是否正确、稳定、可复现 | [项目 ↓](#agent-eval) |
+| **02 · AI Evaluation & Reliability** | 判断 Agent 的输出是否正确、稳定、可复现 | [项目 ↓](#agent-eval) |
 | **03 · Data Science & Statistics** | 用统计、实验和机器学习把数据变成可信结论 | [项目 ↓](#data-science) |
-| **04 · Esports Intelligence** | 用赛事数据、建模和工具支持赛训分析与决策 | [项目 ↓](#esports) |
+| **04 · Game Data Research & Products** | 开展游戏数据研究，研发商业化分析产品 | [项目 ↓](#esports) |
 | **05 · Developer Tools & Open Source** | 改进 AI Coding、工具调用与开发者工作流 | [项目 ↓](#dev-tools) |
-| **06 · Open Learning & Research** | 整理前沿研究与中文学习资源 | [项目 ↓](#06--open-learning--research) |
+| **06 · Frontier AI Research** | 探索 Agent、评测与数据工程的前沿问题 | [项目 ↓](#frontier-ai) |
 
 **Selected results:** Kaggle [ROGII Geology Prediction](https://github.com/hccccc01333/rogii-487th-place-solution) **487 / 6,125 (Top 8%)** · [AI Agent Security](https://github.com/hccccc01333/ai-agent-security-redteam) **Bronze Medal**
 
@@ -82,9 +82,10 @@
 ## 04 / Esports Intelligence
 <sub>KPL · MATCH ANALYTICS · DRAFT STRATEGY</sub>
 
-**把赛事数据从“展示统计”推进到“支持复盘与决策”。** 这个方向融合了数据采集、建模、产品设计与策略研究。
+**游戏数据研究与商业化产品研发。** 覆盖赛事数据采集、BP 建模、战队复盘与本地赛训工具，也探索游戏社区用户行为预测。
 
 - **[王者荣耀赛训工具 · 商业版](https://hccccc01333.github.io/kpl-scrim-lab-site/)** — 独立研发的本地赛训产品，面向对局数据采集、选手与英雄分析、BP 和训练赛复盘。[产品仓库](https://github.com/hccccc01333/wzry-scrim-tool)。
+- **[TapTap Forecast Agent](https://github.com/hccccc01333/taptap-forecast-agent)** — 使用公开行为数据研究用户未来 30 天的内容活跃倾向，输出风险分层与离线验证结果。
 - **[KPL Research](https://github.com/hccccc01333/kpl-research)** — 从赛事数据采集到比赛预测、战队/选手比较、时间序列分析与复盘的研究项目。
 - **[KPL Data Site](https://github.com/hccccc01333/KPLdata-site)** — 上述研究的交互展示端；[在线体验](https://hccccc01333.github.io/KPLdata-site/)。
 
